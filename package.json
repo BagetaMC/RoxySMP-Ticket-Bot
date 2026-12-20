@@ -1,0 +1,14 @@
+
+{
+  "name": "roxysmp-ticket-bot",
+  "version": "1.0.0",
+  "description": "RoxySMP Discord Ticket System",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "sql.js": "^1.13.0"
+  }
+}
