@@ -1,2 +1,0 @@
-# RoxySMP-Ticket-Bot
-Idk
